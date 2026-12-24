@@ -1,0 +1,15 @@
+{
+  "name": "atune-plugins",
+  "owner": {
+    "name": "Atune Team",
+    "url": "https://atune.dev"
+  },
+  "plugins": [
+    {
+      "name": "atune",
+      "source": "./",
+      "description": "End-to-end user feedback collection, codebase integration, triage, and replies via Atune Remote MCP (OAuth 2.1).",
+      "version": "2.0.0"
+    }
+  ]
+}

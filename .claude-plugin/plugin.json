@@ -1,0 +1,20 @@
+{
+  "name": "atune",
+  "version": "2.0.0",
+  "description": "Connect Atune Remote MCP (OAuth 2.1) and agent skills to set up feedback links, integrate them into your codebase, triage bugs, and reply to users directly from Claude Code.",
+  "author": {
+    "name": "Atune Team",
+    "url": "https://atune.dev"
+  },
+  "homepage": "https://atune.dev",
+  "repository": "https://github.com/atune-dev/atune-agent",
+  "license": "MIT",
+  "keywords": [
+    "atune",
+    "feedback",
+    "mcp",
+    "oauth"
+  ],
+  "skills": "./skills",
+  "mcpServers": "./.mcp.json"
+}

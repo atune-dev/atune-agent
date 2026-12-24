@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.atune-dev/atune",
+  "title": "Atune Feedback Management",
+  "description": "Zero-config Remote MCP for Atune: OAuth 2.1 onboarding, projects, feedback links, code integration specs, and user feedback triage.",
+  "version": "2.0.0",
+  "websiteUrl": "https://atune.dev",
+  "repository": {
+    "url": "https://github.com/atune-dev/atune-agent",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://atune.dev/api/mcp"
+    }
+  ]
+}

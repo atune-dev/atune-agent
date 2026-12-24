@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "atune": {
+      "type": "http",
+      "url": "https://atune.dev/api/mcp"
+    }
+  }
+}

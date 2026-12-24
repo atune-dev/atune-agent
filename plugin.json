@@ -1,0 +1,22 @@
+{
+  "name": "atune",
+  "version": "2.0.0",
+  "description": "End-to-end user feedback collection, codebase integration, triage, and customer reply workflows powered by Atune Remote MCP (OAuth 2.1).",
+  "author": {
+    "name": "Atune Team",
+    "url": "https://atune.dev"
+  },
+  "homepage": "https://atune.dev",
+  "repository": "https://github.com/atune-dev/atune-agent",
+  "license": "MIT",
+  "keywords": [
+    "feedback",
+    "atune",
+    "mcp",
+    "oauth",
+    "customer-support",
+    "product-management"
+  ],
+  "skills": "./skills",
+  "mcpServers": "./.mcp.json"
+}
